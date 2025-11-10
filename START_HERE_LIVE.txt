@@ -1,0 +1,263 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║        🇸🇴 SOMALIA DASHBOARD - LIVE WEB APPLICATION 🇸🇴                ║
+║                                                                        ║
+║         Auto-Updating • Real-Time • Accessible Anywhere                ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+
+🎉 CONGRATULATIONS! YOU NOW HAVE TWO OPTIONS:
+
+┌────────────────────────────────────────────────────────────────────────┐
+│ OPTION 1: STANDALONE DASHBOARD (What you tested)                      │
+└────────────────────────────────────────────────────────────────────────┘
+
+Run locally and generate HTML reports:
+
+  Test:     python main.py
+  Live:     python main.py --live
+  Output:   reports/somalia_dashboard_*.html
+
+
+┌────────────────────────────────────────────────────────────────────────┐
+│ OPTION 2: LIVE WEB DASHBOARD (New - Recommended!)                     │
+└────────────────────────────────────────────────────────────────────────┘
+
+Deploy online for 24/7 access with auto-updates:
+
+  Features:
+    ✅ Accessible from anywhere (any device, any browser)
+    ✅ Auto-updates every 5 minutes from ONA
+    ✅ No manual running needed
+    ✅ API endpoints for data access
+    ✅ FREE to host on Render.com
+    ✅ HTTPS secure connection
+    ✅ Share one URL with entire team
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚀 QUICK START: DEPLOY LIVE DASHBOARD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+METHOD 1: AUTOMATED SCRIPT (Easiest)
+────────────────────────────────────────────────────────────────────────
+
+  Step 1: Run the deployment script
+    ./deploy.sh
+
+  Step 2: Follow the prompts
+    - Enter your GitHub username
+    - Push to GitHub
+    - Deploy on Render.com
+
+  Step 3: Access your live dashboard
+    https://somalia-dashboard-xxxx.onrender.com
+
+
+METHOD 2: MANUAL DEPLOYMENT (Step-by-step)
+────────────────────────────────────────────────────────────────────────
+
+  ▶ STEP 1: Push to GitHub
+
+    git init
+    git add .
+    git commit -m "Somalia Dashboard Live"
+    git remote add origin https://github.com/YOUR_USER/somalia-dashboard.git
+    git push -u origin main
+
+
+  ▶ STEP 2: Deploy on Render
+
+    1. Go to: https://render.com
+    2. Sign up/Login with GitHub
+    3. Click "New +" → "Web Service"
+    4. Connect: somalia-dashboard repository
+    5. Settings auto-filled ✓
+    6. Add Environment Variables:
+       - ONA_API_TOKEN = 9cbc65f1c34ff5a3623cdac41043b788014992c0
+       - FORM_ID = 864832
+    7. Plan: Free
+    8. Click "Create Web Service"
+    9. Wait 2-3 minutes
+    10. Dashboard is LIVE! 🎉
+
+
+  ▶ STEP 3: Share with Team
+
+    Your dashboard URL:
+      https://somalia-dashboard-xxxx.onrender.com
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🧪 TEST LOCALLY FIRST (Recommended)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Before deploying online, test the web version locally:
+
+  Step 1: Install web dependencies
+    pip install flask flask-cors gunicorn
+
+  Step 2: Run web server
+    python app.py
+
+  Step 3: Open browser
+    http://localhost:5000
+
+  Step 4: Test features
+    ✓ Dashboard loads
+    ✓ Data updates from ONA
+    ✓ Charts are interactive
+    ✓ Auto-refresh works
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📁 NEW FILES FOR LIVE DASHBOARD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  🆕 app.py                - Flask web application (main server)
+  🆕 DEPLOYMENT_GUIDE.md   - Complete deployment instructions
+  🆕 deploy.sh             - Automated deployment script
+  🆕 render.yaml           - Render configuration
+  🆕 .gitignore            - Git ignore patterns
+  📝 requirements.txt      - Updated with Flask dependencies
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🌟 LIVE DASHBOARD FEATURES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✅ Auto-refresh every 5 minutes
+  ✅ Real-time ONA data sync
+  ✅ Accessible 24/7 from anywhere
+  ✅ Mobile-responsive design
+  ✅ HTTPS secure
+  ✅ No manual intervention needed
+  ✅ API endpoints:
+     • /api/status          - Dashboard status
+     • /api/update          - Force update
+     • /api/data/summary    - Summary stats
+     • /api/data/districts  - District data
+     • /api/data/enumerators - Enumerator data
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💰 COST: 100% FREE
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Render.com Free Tier includes:
+    ✅ 750 hours/month (24/7 coverage)
+    ✅ Automatic HTTPS
+    ✅ Auto-deploys from GitHub
+    ✅ 512MB RAM
+    ✅ Environment variables
+
+  Limitation:
+    ⚠️  Sleeps after 15 min inactivity
+    ⚠️  First request after sleep: ~30 seconds
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📖 DOCUMENTATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  📘 DEPLOYMENT_GUIDE.md    - Detailed deployment instructions
+  📘 README.md              - Project overview
+  📘 USAGE_GUIDE.md         - How to use the dashboard
+  📘 INTERPRETATION_GUIDE.md - How to read results
+  📘 QUICK_REFERENCE.txt    - Quick lookup
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎯 RECOMMENDED WORKFLOW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  For Daily Use:
+    ✅ Deploy live dashboard once
+    ✅ Share URL with team
+    ✅ Everyone accesses same dashboard
+    ✅ Auto-updates throughout the day
+    ✅ No manual running needed
+
+  For Offline Reports:
+    ✅ Run: python main.py --live
+    ✅ Get: HTML report file
+    ✅ Share: Email/WhatsApp
+    ✅ Archive: Historical records
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🚨 IMPORTANT NOTES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ⚠️  Keep your ONA_API_TOKEN secure
+      - Use environment variables (not hardcoded)
+      - Don't commit to public GitHub repos
+      - Set in Render dashboard, not in code
+
+  ⚠️  First deployment takes 2-3 minutes
+      - Render installs all dependencies
+      - Subsequent updates are faster
+
+  ⚠️  Free tier sleeps after inactivity
+      - First request might be slow
+      - Dashboard auto-refreshes to stay awake
+      - Or upgrade to paid tier ($7/month)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+❓ FREQUENTLY ASKED QUESTIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Q: Which option should I use?
+  A: Live dashboard for daily monitoring, standalone for archives
+
+  Q: Can I use both?
+  A: Yes! They're independent and complementary
+
+  Q: Is the live version secure?
+  A: Yes - HTTPS encrypted, credentials in env variables
+
+  Q: How often does it update?
+  A: Every 5 minutes automatically (configurable)
+
+  Q: What if I want to update immediately?
+  A: Visit: /api/update endpoint
+
+  Q: Can I customize the update frequency?
+  A: Yes - edit app.py line 162 (time.sleep value)
+
+  Q: Is it really free?
+  A: Yes - Render's free tier is perfect for this
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🎓 GETTING STARTED (Choose One)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  Option A: Quick Deploy (5 minutes)
+    1. Run: ./deploy.sh
+    2. Follow prompts
+    3. Access live dashboard
+
+  Option B: Test First (10 minutes)
+    1. Run: python app.py
+    2. Test: http://localhost:5000
+    3. Then deploy with ./deploy.sh
+
+  Option C: Keep Standalone Only
+    1. Use: python main.py --live
+    2. Share: Generated HTML files
+    3. No deployment needed
+
+
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║  🎉 You have everything you need for a world-class monitoring         ║
+║     system! Choose the deployment method that works best for you.     ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+Need help? Read DEPLOYMENT_GUIDE.md for detailed instructions!
+
+Version 2.0.0 | Live Dashboard | November 2025

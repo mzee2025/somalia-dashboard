@@ -1,0 +1,224 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                                                                  ║
+║        🇸🇴 SOMALIA DATA QUALITY DASHBOARD - QUICK REF 🇸🇴        ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🚀 QUICK START                                                  │
+└─────────────────────────────────────────────────────────────────┘
+
+  Sample Data (Testing):     python main.py
+  Live ONA Data:             python main.py --live
+  Quick Script:              ./run.sh
+
+┌─────────────────────────────────────────────────────────────────┐
+│ ⚙️  SETUP (First Time Only)                                      │
+└─────────────────────────────────────────────────────────────────┘
+
+  1. Install:     pip install -r requirements.txt
+  2. Configure:   Edit config.py with:
+                  - ONA_API_TOKEN
+                  - FORM_ID
+  3. Test:        python main.py
+  4. Run:         python main.py --live
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📊 OUTPUT LOCATION                                              │
+└─────────────────────────────────────────────────────────────────┘
+
+  Dashboard:   reports/somalia_dashboard_YYYYMMDD_HHMMSS.html
+  Open in:     Any web browser
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🎯 QUALITY THRESHOLDS (Configurable)                           │
+└─────────────────────────────────────────────────────────────────┘
+
+  Interview Duration:
+    ⚠️  Too Short:    < 50 minutes
+    ✅ Acceptable:   50-120 minutes
+    ⚠️  Too Long:    > 120 minutes
+
+  Quality Score:
+    🟢 Excellent:    90-100%
+    🟢 Good:         85-89%
+    🟡 Fair:         70-84%
+    🔴 Poor:         < 70%
+
+  Completion Rate (per district):
+    🟢 Target:       ≥ 95%
+    🟡 Acceptable:   85-94%
+    🔴 Needs Work:   < 85%
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🔍 WHAT IT CHECKS                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+  ✅ Duplicate submissions
+  ✅ Interview duration (too short/long)
+  ✅ Missing values (by enumerator & field)
+  ✅ Incomplete submissions (missing required fields)
+  ✅ Daily submission trends
+  ✅ Completion rates by district
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📈 DASHBOARD SECTIONS                                           │
+└─────────────────────────────────────────────────────────────────┘
+
+  1. Summary Cards         - Key metrics at a glance
+  2. Daily Trends         - Submission patterns over time
+  3. District Completion  - Performance by location
+  4. Duration Analysis    - Interview timing distribution
+  5. Enumerator Performance - Individual quality scores
+  6. Issues Breakdown     - What's causing problems
+  7. Missing Values Map   - Heatmap of gaps
+  8. Detailed Tables      - Full data for investigation
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 👥 ENUMERATOR TRACKING                                          │
+└─────────────────────────────────────────────────────────────────┘
+
+  Dashboard shows by name:
+    • Who has missing values (and how many)
+    • Who submitted incomplete data
+    • Who has duration issues
+    • Individual quality scores
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📁 FILE GUIDE                                                   │
+└─────────────────────────────────────────────────────────────────┘
+
+  START HERE:
+    PROJECT_SUMMARY.md    - This project overview
+    README.md             - Technical documentation
+
+  WHEN USING:
+    USAGE_GUIDE.md        - Step-by-step instructions
+    
+  AFTER RESULTS:
+    INTERPRETATION_GUIDE.md - How to read findings
+
+  TO RUN:
+    run.sh               - Easy one-command start
+    main.py              - Main Python script
+
+  TO CONFIGURE:
+    config.py            - All settings here
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🛠️  COMMON COMMANDS                                              │
+└─────────────────────────────────────────────────────────────────┘
+
+  Install dependencies:
+    pip install -r requirements.txt --break-system-packages
+
+  Test with sample data:
+    python main.py
+
+  Run with real ONA data:
+    python main.py --live
+
+  Make script executable:
+    chmod +x run.sh
+
+  View latest dashboard:
+    ls -lt reports/*.html | head -1
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🐛 TROUBLESHOOTING                                              │
+└─────────────────────────────────────────────────────────────────┘
+
+  Error: "Connection Error"
+    → Check internet connection
+    → Verify ONA_API_TOKEN in config.py
+    
+  Error: "ModuleNotFoundError"
+    → Run: pip install -r requirements.txt
+    
+  Dashboard blank/broken
+    → Open browser console (F12)
+    → Check for JavaScript errors
+    → Try different browser
+    
+  Wrong data showing
+    → Verify FORM_ID in config.py
+    → Check API token permissions
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📞 HELP RESOURCES                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+  1. Check console output for error details
+  2. Review USAGE_GUIDE.md troubleshooting section
+  3. Test with sample data first
+  4. Verify all config.py settings
+
+┌─────────────────────────────────────────────────────────────────┐
+│ ✨ DAILY WORKFLOW                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+  Morning:
+    1. Run dashboard: python main.py --live
+    2. Review quality score
+    3. Check flagged issues
+    
+  During Day:
+    4. Contact enumerators with issues
+    5. Follow up on incomplete submissions
+    6. Monitor progress
+    
+  Evening:
+    7. Review daily submission count
+    8. Compare to targets
+    9. Plan tomorrow's actions
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🎯 ACTION PRIORITIES                                            │
+└─────────────────────────────────────────────────────────────────┘
+
+  URGENT (Today):
+    🔴 Incomplete submissions → Contact enumerators
+    🔴 Duplicates → Delete from ONA
+    🔴 Quality score < 70% → Immediate intervention
+
+  IMPORTANT (This Week):
+    🟡 Missing values → Targeted training
+    🟡 Duration issues → Process review
+    🟡 Low district completion → Supervisor visit
+
+  ROUTINE (Ongoing):
+    🟢 Monitor trends
+    🟢 Share best practices
+    🟢 Document improvements
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 📊 SUCCESS METRICS TO TRACK                                     │
+└─────────────────────────────────────────────────────────────────┘
+
+  Weekly:
+    • Overall quality score trend
+    • Completion rate by district
+    • Number of flagged issues
+
+  Monthly:
+    • Quality score: Target 85%+
+    • Duplicates: Target < 2%
+    • Missing values: Decreasing trend
+
+┌─────────────────────────────────────────────────────────────────┐
+│ 🎓 BEST PRACTICES                                               │
+└─────────────────────────────────────────────────────────────────┘
+
+  ✅ Run dashboard daily
+  ✅ Act on findings within 24 hours
+  ✅ Share results with team
+  ✅ Celebrate improvements
+  ✅ Document lessons learned
+  ✅ Keep config.py updated
+  ✅ Archive old dashboards for comparison
+
+╔══════════════════════════════════════════════════════════════════╗
+║  💾 Save this file for quick reference while using the system!  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+Version: 1.0.0 | Last Updated: Nov 2025 | Somalia Data Quality Team
